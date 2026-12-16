@@ -1,0 +1,52 @@
+# Publication and reuse rights
+
+## Code and documentation: MIT
+
+Project source code, scripts, tests and project documentation are licensed under the [MIT License](LICENSE). Preserve its copyright and permission notice when redistributing that software. Third-party components retain their own licenses.
+
+**The MIT license does not cover the character artwork, Flow assets, embedded image data or audio described below.** Their presence in the repository, a preview or a downloadable package is not a redistribution license.
+
+## Character artwork and Flow assets: no redistribution
+
+Yang's decision is that the character art and Flow assets may not be redistributed. This restriction covers the supplied reference sheet, raw and normalized exports, generated layers, mixed and pure Flow artwork, and copies of that artwork embedded in JSON packages, previews or exported images.
+
+Relevant paths include:
+
+- `assets/reference/**`
+- `assets/character/**`
+- `assets/character-flow/**`
+
+Documentation files in those directories remain project documentation; the restriction concerns their artwork and image data, not the explanation of the format. Exporting, cropping, transforming, rebuilding or embedding an image does not make it MIT-licensed. Obtain separate permission from the relevant rightsholder before redistributing these assets; otherwise use your own cleared artwork.
+
+The reference was supplied by Yang, and derivatives were authored with Google Flow / Nano Banana 3. Provenance records the process, not an independent verification of ownership. A source-code license does not grant rights in an input character or in model output.
+
+## Audio and user-provided data
+
+`assets/audio/luma-demo.wav` is fixed mechanical speech generated offline with eSpeak NG. It is not source code and is excluded from the MIT grant; no separate redistribution permission is granted by this file. Use your own cleared audio for redistributed examples unless separate permission has been obtained.
+
+Imported images, JSON and audio remain subject to their respective rightsholders' terms. The application does not validate ownership or grant additional rights.
+
+## Third parties
+
+Dependencies retain their own licenses regardless of the project's MIT license. The lockfile records versions; review the full dependency tree and preserve applicable notices in published builds.
+
+| Component     | Use                                           | License / source                                                                                              |
+| ------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| PixiJS        | Bundled runtime                               | MIT — [upstream](https://github.com/pixijs/pixijs)                                                            |
+| esbuild       | Build tool                                    | MIT — [upstream](https://github.com/evanw/esbuild)                                                            |
+| Prettier      | Development formatter                         | MIT — [upstream](https://github.com/prettier/prettier)                                                        |
+| eSpeakNG1.50  | Offline WAV authoring; engine not bundled     | GPL-3.0-or-later — [upstream](https://github.com/espeak-ng/espeak-ng), [fixture](assets/audio/README.md)      |
+| Noto Serif SC | Optional remote Google Fonts, system fallback | SIL Open Font License 1.1 — [font license](https://github.com/google/fonts/blob/main/ofl/notoserifsc/OFL.txt) |
+
+The eSpeak engine license and generated-audio rights are separate questions; no WAV license is inferred from the engine license. Flow is an external authoring service, not a bundled dependency or an automatic grant of rights in the input character.
+
+Architectural ideas reference [vibe-puppet](https://github.com/flowith-ai/vibe-puppet); this project does not claim to redistribute its implementation. gniang and Langcore artwork were not used.
+
+## Redistributing the software
+
+1. Preserve the MIT notice for project code and documentation.
+2. Omit the restricted artwork, embedded image data and unlicensed demo audio from redistributed source archives or builds, or obtain separate permission. New images still need their own layer preparation and rigging; this is not automatic binding.
+3. Preserve applicable third-party license texts and notices for dependencies included in your distribution.
+4. Public demo releases use only `demo-site/` from `npm run build:demo`, not the private `site/` preview or the repository. Review its contents and verify deployment at the domain root or project subdirectory. The demo exposes its bundled Flow artwork to browsers; it does not grant redistribution rights or publish the private repository, history, original reference sheet or mixed archive.
+
+These boundaries do not change the repository's visibility or grant asset redistribution rights.
